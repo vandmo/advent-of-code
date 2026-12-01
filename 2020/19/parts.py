@@ -1,6 +1,5 @@
 import re
 
-
 type Rule = tuple[tuple[str | int, ...], ...]
 
 

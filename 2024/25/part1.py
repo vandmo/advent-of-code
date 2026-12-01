@@ -1,6 +1,5 @@
 from itertools import batched, product
 
-
 with open("input.txt") as f:
     lines = [line.strip() for line in f.readlines() if line.strip() != ""]
 

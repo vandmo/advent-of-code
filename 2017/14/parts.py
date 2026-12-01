@@ -2,7 +2,6 @@ from functools import reduce
 from itertools import batched
 from operator import xor
 
-
 INPUT = open("input.txt").read().strip()
 
 

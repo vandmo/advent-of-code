@@ -1,6 +1,5 @@
 from graphml import Graph
 
-
 with open("input.txt") as f:
     lines = [line.strip() for line in f.readlines() if line.strip() != ""]
 

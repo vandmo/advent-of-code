@@ -1,14 +1,10 @@
 from math import prod
 
-monster = (
-    """
+monster = """
 |                  # 
 |#    ##    ##    ###
 | #  #  #  #  #  #
-""".strip()
-    .replace("|", "")
-    .splitlines()
-)
+""".strip().replace("|", "").splitlines()
 
 monster_coords = []
 for y, line in enumerate(monster):

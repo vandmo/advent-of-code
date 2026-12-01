@@ -1,6 +1,5 @@
 from math import prod
 
-
 lines = [line.strip("\n") for line in open("input.txt") if line.strip()]
 
 
