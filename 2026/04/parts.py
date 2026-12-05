@@ -1,24 +1,20 @@
-def can_produce(pre, post):
-    for i, c in enumerate(post):
-        prec = pre[i % len(pre)]
-        if c != "?" and prec != "?" and c != prec:
-            return False
-    pre = [*pre]
-    for i, c in enumerate(post):
-        if c != "?":
-            prec = pre[i % len(pre)]
-            if prec == "?":
-                pre[i % len(pre)] = c
-            elif prec != c:
+def can_produce(left, right):
+    left = [*left]
+    for i, rightc in enumerate(right):
+        if rightc != "?":
+            leftc = left[i % len(left)]
+            if leftc == "?":
+                left[i % len(left)] = rightc
+            elif leftc != rightc:
                 return False
     return True
 
 
 def find(barcode):
     for i in range(1, len(barcode) + 1):
-        post = barcode[i:]
-        pre = barcode[:i]
-        if can_produce(pre, post):
+        left = barcode[:i]
+        right = barcode[i:]
+        if can_produce(left, right):
             return i
     assert False
 
