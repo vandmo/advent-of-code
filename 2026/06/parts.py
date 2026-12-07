@@ -39,7 +39,7 @@ def layout(connections):
             ]
             return len(neighbours_seen), -len(neighbours_unseen)
 
-        # Choosing the neighbour with most seen neibours and least unseen neighbours traces the grid in an S-like pattern
+        # Choosing the neighbour with most seen neighbours and least unseen neighbours traces the grid in an S-like pattern
         next_light = max(candidates, key=prio)
         visited.append(next_light)
         light = next_light

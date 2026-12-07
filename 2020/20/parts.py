@@ -148,15 +148,15 @@ for tile_id, tile in tiles.items():
 
 
 def find_corners():
-    neibour_count = dict()
+    neighbour_count = dict()
     for v in side_to_tile_id.values():
         assert v
         C = len(v) - 1
         if C > 0:
             for tile in v:
-                neibour_count[tile] = neibour_count.get(tile, 0) + C
+                neighbour_count[tile] = neighbour_count.get(tile, 0) + C
 
-    return [tile_id for tile_id, nc in neibour_count.items() if nc == 4]
+    return [tile_id for tile_id, nc in neighbour_count.items() if nc == 4]
 
 
 corners = find_corners()
